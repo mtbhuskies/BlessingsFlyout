@@ -26,7 +26,7 @@ Without the macro on a bar, a floating Blessings button is shown instead:
 ## Install
 
 1. Download the latest release.
-2. Unzip it into `World of Warcraft\_classic_\Interface\AddOns\`, so you have an `AddOns\BlessingsFlyout` folder.
+2. Unzip it into `World of Warcraft\_forever_\Interface\AddOns\`, so you have an `AddOns\BlessingsFlyout` folder.
 3. Restart the game or type `/reload`.
 
 ## Use
