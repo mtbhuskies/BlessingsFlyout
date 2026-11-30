@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Blessings Flyout
+## Notes: Brings back the Paladin "Blessings" flyout button from the WoW Forever beta.
+## Version: 1.0
+## IconTexture: Interface\Icons\Spell_Magic_MageArmor
+## SavedVariables: BlessingsFlyoutDB
+
+BlessingsFlyout.lua
