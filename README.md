@@ -2,6 +2,18 @@
 
 Brings back the Paladin **Blessings** flyout from the WoW: Forever beta: one action bar button that opens a row of every blessing you've learned.
 
+![The Blessings flyout opening from an action bar slot](screenshots/action-bar.png)
+
+## Screenshots
+
+The flyout open, with every learned blessing in a row:
+
+![The Blessings flyout open](screenshots/flyout-open.png)
+
+Without the macro on a bar, a floating Blessings button is shown instead:
+
+![The floating Blessings button and its tooltip](screenshots/floating-button.png)
+
 ## Features
 
 - One action bar slot for all your blessings: Might, Kings, Wisdom, Freedom, Protection, Sacrifice and the Greater Blessings
